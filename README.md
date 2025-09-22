@@ -25,5 +25,6 @@ Protafolio desarrollado como práctica del curso de **Alura**.
    git clone https://github.com/KeyMedDev/Portafolio-Alura.git
 
   2. Entra a la carpeta del proyecto:
-  ```bash
-   cd Portafolio-Alura
+   ```bash
+   cd Porfolio_Alura
+
