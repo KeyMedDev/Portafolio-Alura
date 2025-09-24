@@ -7,7 +7,7 @@ Protafolio desarrollado como práctica del curso de **Alura**.
 
 
 ## 🚀 Demo
-👉 [Ver en línea en Vercel](https://portafolio-alura-nx9ezrfn4-s1441s-projects.vercel.app/)
+👉 [Ver en línea en Vercel](https://portafolio-alura-jet.vercel.app/)
 
 ## 🛠️ Tecnologías utilizadas
 - **HTML5** → para la estructura de la página.
@@ -27,4 +27,5 @@ Protafolio desarrollado como práctica del curso de **Alura**.
   2. Entra a la carpeta del proyecto:
    ```bash
    cd Porfolio_Alura
+
 
